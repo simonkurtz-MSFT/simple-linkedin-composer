@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       emoji-picker-element:
-        specifier: 1.29.1
-        version: 1.29.1
+        specifier: 1.30.0
+        version: 1.30.0
       emoji-picker-element-data:
         specifier: 1.8.0
         version: 1.8.0
@@ -580,8 +580,8 @@ packages:
   emoji-picker-element-data@1.8.0:
     resolution: {integrity: sha512-VfRuRJNEDLS1JKlNS4olaqhjX5S1nnZ+ZHG73b/dV8QeZyi0yPruTPEE72EmF6XO3k/9hj3lybMIYMOYXb/57A==}
 
-  emoji-picker-element@1.29.1:
-    resolution: {integrity: sha512-TOiHzu9Dqib3x4MwcAi3wi3RdyT4SoeB4b15AvH1ks4SBwTl7DeebhZ0d3x6dNi4XfNU7IGRZ7NBQllj0RqwrQ==}
+  emoji-picker-element@1.30.0:
+    resolution: {integrity: sha512-np3TpZdaUds3k+mb+uPssnqifDjOSo9ZMzFl/xqLif4qPEZXCgtzuz2AmgP1KBmptOAmxUURJnzK/l14qHuF4A==}
 
   emoji-regex@8.0.0:
     resolution: {integrity: sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A==}
@@ -2021,7 +2021,7 @@ snapshots:
 
   emoji-picker-element-data@1.8.0: {}
 
-  emoji-picker-element@1.29.1: {}
+  emoji-picker-element@1.30.0: {}
 
   emoji-regex@8.0.0: {}
 
