@@ -31,7 +31,7 @@
     "check": "pnpm lockfile:check && pnpm format:check && pnpm lint && pnpm test && pnpm build"
   },
   "dependencies": {
-    "emoji-picker-element": "1.29.1",
+    "emoji-picker-element": "1.30.0",
     "emoji-picker-element-data": "1.8.0",
     "quill": "2.0.2"
   },
